@@ -13,14 +13,27 @@
 </head>
 <body>
   <h1>Privacy Policy — Road Mapper</h1>
-  <p><strong>Last updated:</strong> 2026-11-24<br>
+  <p><strong>Last updated:</strong> 2026-12-22<br>
   <strong>Developer:</strong> VaelNTN Studios<br>
   <strong>Package ID:</strong> <code>com.bestgpsthereis.app</code><br>
   <strong>Contact:</strong> <a href="mailto:natanhae@gmail.com">natanhae@gmail.com</a></p>
 
   <div class="card">
     <h2>Overview &amp; Data Handling</h2>
-    <p>Road Mapper uses your GPS coordinates locally on your device to display your map position, provide turn-by-turn voice guidance, and request routes from your selected routing provider (OpenStreetMap/Valhalla/Photon). Vehicle dimensions, favorites, and settings are stored strictly locally. Zero ads and zero analytics trackers.</p>
+    <p>Road Mapper uses your GPS location to show where you are on the map, plan routes and give spoken directions. The map, route and search services listed below receive the location they need for that. Vehicle dimensions, favorites, and settings are stored strictly locally. Zero ads and zero analytics trackers.</p>
+  </div>
+
+  <div class="card">
+    <h2>Services your device contacts</h2>
+    <p>To make the app work, your device sends data directly to these services. The developer runs no server for this and stores nothing.</p>
+    <ul>
+      <li>Map tiles: OpenFreeMap (fallback: tile.openstreetmap.org) receive the map area you look at.</li>
+      <li>Routes and speed limits: Valhalla (openstreetmap.de) and OSRM at routing.openstreetmap.de (FOSSGIS) receive start, destination, the route line and, when driving without a route, your last few positions. OpenRouteService or HERE only with your own key.</li>
+      <li>Search and addresses: Photon (komoot) and Nominatim receive your search text and nearby location.</li>
+      <li>Road signs and places: public Overpass servers (overpass-api.de, private.coffee, kumi.systems) receive the area around you and points along your route.</li>
+      <li>Radio: Nominatim receives your location to find your country; radio-browser.info and the station you play receive a normal internet connection.</li>
+      <li>Voice commands (only if you use them): your phone's own speech service, usually from Google, turns what you say into text and may send the sound to its servers. The app listens only after you tap the microphone or, with hands-free switched on, while you navigate with the app on the screen. The app does not record or keep sound.</li>
+    </ul>
   </div>
 
   <div class="card">
@@ -30,7 +43,7 @@
 
   <div class="card">
     <h2>Data Deletion &amp; Contact</h2>
-    <p>To delete locally stored data, uninstall the app or clear app storage on your device. For any privacy questions or leaderboard removal requests, contact <a href="mailto:natanhae@gmail.com">natanhae@gmail.com</a> or visit <a href="https://github.com/VaelNTN/best-gps-there-is-app">github.com/VaelNTN/best-gps-there-is-app</a>.</p>
+    <p>To delete locally stored data, uninstall the app or clear app storage on your device. If Android backup is switched on, Google may keep a copy of the app data in your own Google account. For any privacy questions, contact <a href="mailto:natanhae@gmail.com">natanhae@gmail.com</a>.</p>
   </div>
 </body>
 </html>
